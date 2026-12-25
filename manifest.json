@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "MSP2 Apex",
+  "version": "3.0",
+  "content_scripts": [
+    {
+      "matches": ["*://*.moviestarplanet2.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
